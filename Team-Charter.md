@@ -34,4 +34,9 @@ Thais Da Silva -Skills: C#, Javascript, SQLServer, React, Pig, JQuery, LINQ, HTM
  
 Ken Evans - Skills: C#, JavaScript. SQL/T-SQL, React, HTML, CSS, Bootstrap, Git, Software Testing, Excel, and Word.
 
+**# 4. Team Meetings - Expectations and Responsibilities**
+
+Our meeting will be scheduled based on a load of work for the week. The meetings will be held on zoom and we will be recording the meetings. The leader will be the note taker, but the members also should make their own notes. The team will be communicating every day through the WhatsApp app, so we can manage the project efficiently. Our members are responsible for their individual work, however, we will be helping anyone behind to move forward.
+
+5.  Equal Commitment
 
