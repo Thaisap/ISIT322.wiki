@@ -1,4 +1,4 @@
-
+![charter](https://github.com/Thaisap/ISIT322/blob/master/Charter.JPG)
 Team Name: Tudors
 Team Members: Chunyao Li, Thais Da Silva, Dylan Harkness, Kenneth Evans
 Date: 05/19/2020
@@ -50,3 +50,4 @@ Everyone should be responsible and communicate to the team or leader what the is
 **### Document Work Log:**
  
 To assist in assessing the contributions made by the individual team members, the team must complete the table below:
+![charter](https://github.com/Thaisap/ISIT322/blob/master/Charter.JPG)
