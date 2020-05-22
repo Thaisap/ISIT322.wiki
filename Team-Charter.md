@@ -1,11 +1,4 @@
-![charter](https://github.com/Thaisap/ISIT322/blob/master/Charter.JPG)
-Team Name: Tudors
-Team Members: Chunyao Li, Thais Da Silva, Dylan Harkness, Kenneth Evans
-Date: 05/19/2020
-Project Title: Find Tutors
-Lead Contact: Thais Da Silva
-
-
+![Team Members](https://github.com/Thaisap/ISIT322/blob/6c0b7b06669ba0b429669f41a46b90c8f0bb856f/WikiPhotos/TeamMembers.JPG)
 # 1.    Project Statement, Scope, and Scale
 
 The purpose of this project is to create a prototype of a mobile app that helps the user to find tutors based on their location. Tutor Finder app that runs in the cloud with a high level of technology/platform that will be a great solution to match students with available local tutors in the appropriate subject. The application will allow users to register as either students or tutors and present the applicable User Interface. Students and tutors are notified if each selects the other; in this respect, the basic paradigm is like existing dating applications.
@@ -50,4 +43,4 @@ Everyone should be responsible and communicate to the team or leader what the is
 **### Document Work Log:**
  
 To assist in assessing the contributions made by the individual team members, the team must complete the table below:
-![charter](https://github.com/Thaisap/ISIT322/blob/master/Charter.JPG)
+![worklog](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/Charter.JPG)
