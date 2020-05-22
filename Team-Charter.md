@@ -1,4 +1,4 @@
-![Team Members](https://github.com/Thaisap/ISIT322/blob/6c0b7b06669ba0b429669f41a46b90c8f0bb856f/WikiPhotos/TeamMembers.JPG)
+![Team Members](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/TeamMembers.JPG)
 # 1.    Project Statement, Scope, and Scale
 
 The purpose of this project is to create a prototype of a mobile app that helps the user to find tutors based on their location. Tutor Finder app that runs in the cloud with a high level of technology/platform that will be a great solution to match students with available local tutors in the appropriate subject. The application will allow users to register as either students or tutors and present the applicable User Interface. Students and tutors are notified if each selects the other; in this respect, the basic paradigm is like existing dating applications.
@@ -40,7 +40,7 @@ One hour per day or 7 hours in the week, at least. This will be depending on how
 
 Everyone should be responsible and communicate to the team or leader what the issue is or what is going on, so we can avoid conflict and keep making progress in the project. Communication is the key to have success in any project. 
 
-**### Document Work Log:**
+### Document Work Log:
  
 To assist in assessing the contributions made by the individual team members, the team must complete the table below:
 ![worklog](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/Charter.JPG)
