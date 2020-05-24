@@ -191,6 +191,7 @@ Payment feature to tutor fees is scheduled for revision 3.
     4.1.6. The new user screen will have a field for the user’s telephone number
 
       4.1.6.1. The telephone number field will be pre-filled with the device phone number, but allow the user to change the number
+
     4.1.7. The new user screen will have a field for the user’s Email address 
 
     4.1.8. The new user screen will have a save button
