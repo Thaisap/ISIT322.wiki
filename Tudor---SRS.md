@@ -186,9 +186,14 @@ Payment feature to tutor fees is scheduled for revision 3.
 
     4.1.4. The new user screen will have a multi-select field to select subjects
 
-   4.1.5. The new user screen will have a field to select either student or tutor
+    4.1.5. The new user screen will have a field to select either student or tutor
 
-   4.1.6. The new user screen will have a save button
+    4.1.6. The new user screen will have a field for the user’s telephone number
+
+      4.1.6.1. The telephone number field will be pre-filled with the device phone number, but allow the user to change the number
+    4.1.7. The new user screen will have a field for the user’s Email address 
+
+    4.1.8. The new user screen will have a save button
 
   4.2. After the save button is clicked the app will save the profile to the server and on local storage
 
@@ -240,16 +245,40 @@ Payment feature to tutor fees is scheduled for revision 3.
 
 10. The app will display a successful message with the details to the user  
 
-10.1 Successful screen has an end session button. 
+11. The app shall have an edit profile screen
+
+     11.1.  When the edit profile button is pressed the app shall display the edit profile screen Refer to 5.4
+
+     11.1.1. The edit profile screen will display the user type, either Student or Tutor
+
+     11.1.2. The edit profile screen will have a pre-filled editable field for the username
+
+     11.1.3. The edit profile screen will have a pre-filled editable field for the password
+
+     11.1.4. The edit profile screen will have a pre-filled editable field for the location
+
+     11.1.5. The edit profile screen will have a pre-filled editable multi-select field for the subjects
+
+     11.1.6. The edit profile screen will have a pre-filled editable field for the user’s phone number
+
+     11.1.7. The edit profile screen will have a pre-filled editable field for the user’s Email address
+
+     11.1.8. The edit profile screen will have a save button
+
+     11.1.9. The edit profile screen will have a delete button
+
+  11.2. After the save button is clicked the app will save the profile to the server and on local storage
+
+     11.2.1.After the profile is saved the app shall display the main screen
+
+  11.3. After the delete button is clicked the app will delete the profile from local storage and send the delete information to the server
+
+     11.3.1. After the profile is deleted the app shall display the login screen
 
 ***
-
-
-
 
 
 # State Diagram
 ![State Diagram](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/statediagram.jpeg)
 
 # TOR
-
