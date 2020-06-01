@@ -75,4 +75,5 @@ This week was challenging for everyone since we started coding while learning Ko
 
 
 3.2 Search Screen - dropdown subject list
+
 ![searchsubjlist](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/SearchScreen.list.JPG)
