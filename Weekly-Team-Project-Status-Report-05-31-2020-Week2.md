@@ -51,17 +51,28 @@ None
 
 This week was challenging for everyone since we started coding while learning Kotlin and Android Studio. Some of us spend some time trying to fix Android Studio bugs and learning the errors exposed while coding the app. No significant issues were encountered, and we are moving forward and excited to see the final result. This week we created the login screen, registration screen, search/GPS screen. Our goal is to have all buttons and features working on these screens next week. Below are the screenshots of the screens created.
 
-Login Screen
+1. Login Screen
 
 
 ![loginscreen](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/Loginscreen.JPG)
 
-Registration Screen
+2. Registration Screen
 
 
 ![registration](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/RegistrationScreen.JPG)
 
-Search Screen
+2.1 Registration Screen - Subject dropdown list 
 
+![subjectlist](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/Registration.subjectlist.JPG)
+
+3. Search Screen
 
 ![Searchscreen](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/SearchScreen.JPG)
+
+3.1 Search Screen - Gps On
+
+![gpson](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/SearchScreen.gpson.JPG)
+
+
+3.2 Search Screen - dropdown subject list
+![searchsubjlist](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/SearchScreen.list.JPG)
