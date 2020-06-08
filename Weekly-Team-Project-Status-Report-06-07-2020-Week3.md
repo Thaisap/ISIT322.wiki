@@ -21,21 +21,31 @@ https://github.com/Thaisap/ISIT322/wiki
   
 ### 1. Tasks remaining to do
 
+![REMAINING](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/remaining%200607.JPG)
+
 ### 2. Current tasks**
+
+None 
 
 ### 3. Completed tasks
 
+![COMPLETED](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/Completed.JPG)
+
 ### 4. Activity Summary 
 
+![SUMMARY](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/Summary0607.JPG)
 ### 5. Problems encountered or potential problems expected:
 
 None
 
 ### 6. WBS - Work Breakdown Structure
+![wbs1](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/WBS0607.JPG)
+
+![wbs2](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/WBS20607.JPG)
 
 ### 7. Team Retrospective
 
-An exciting week for everyone, since we got to see our project running and returning the correct output/data. All the buttons are working correctly, and more than half of the project is done. Everyone delivered their work in the time given, and no significant issues were encounter. For the coming week, the editing profile screen, review screen, and confirmation screen will be implemented in the project. 
+An exciting week for everyone, since we got to see our project running and returning the correct output/data. All the buttons are working correctly, and more than half of the project is done. Everyone delivered their work in the time given, and no significant issues were encounter. For the coming week, a review screen and confirmation screen will be implemented in the project. 
 
 
 1. Login Screen
