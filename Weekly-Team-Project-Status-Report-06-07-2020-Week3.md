@@ -40,10 +40,12 @@ None
 
 ### 6. WBS - Work Breakdown Structure
 
+
 ![wbs1](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/WBS0607.JPG)
 
+
 ![wbs2](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/WBS20607.JPG)
-***
+
 
 
 ### 7. Team Retrospective
