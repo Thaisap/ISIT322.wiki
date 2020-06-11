@@ -190,15 +190,13 @@ Payment feature to tutor fees is scheduled for revision 3.
 
     4.1.6. The new user screen will have a field for the user’s telephone number
 
-      4.1.6.1. The telephone number field will be pre-filled with the device phone number, but allow the user to change the number
-
     4.1.7. The new user screen will have a field for the user’s Email address 
 
     4.1.8. The new user screen will have a save button
 
   4.2. After the save button is clicked the app will save the profile to the server and on local storage
 
-  4.3. After the new profile is saved the app shall display the main screen
+  4.3. After the new profile is saved the user will be sent back to the login screen
 
 5. After a successful login, the app shall display the main screen
 
@@ -214,27 +212,15 @@ Payment feature to tutor fees is scheduled for revision 3.
 
     5.5.1. For a student profile, the database search will return a list of matching tutors
 
-    5.5.2. For a tutor profile, the database search will return a list of matching students
-
 6. After the database search list returns, the app shall display the review screen
 
-  6.1. The review screen will support the swipe gesture to navigate through the list of profiles
+  6.1. The review screen will have a list of tutor profiles/Name
 
   6.2. For a student profile, the review screen will display the profile of one tutor at a time
 
   6.3. For a student profile, the review screen will have a select tutor button
 
     6.3.1. When the select tutor button is pressed, the app will send the displayed tutor selection to the server and save the displayed tutor on the local storage
-
-  6.4. For a tutor profile, the review screen will display the profile of one student at a time
-
-  6.5. For a tutor profile, the review screen will have a select student button
-
-    6.5.1. When the select student button is pressed, the app will save the displayed student in temporary memory
-
-  6.6. For a tutor profile, the review screen will have a send student selections button
-
-    6.6.1. When the selections button is pressed, the app will send the list of selected students to the server and save the list of selected students on the local storage
 
 7. The server will search the database for matches where students and tutors have selected each other
 
@@ -283,3 +269,5 @@ Payment feature to tutor fees is scheduled for revision 3.
 ![State Diagram](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/statediagram.jpeg)
 
 # TOR
+
+![tor](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/TOR.JPG)
