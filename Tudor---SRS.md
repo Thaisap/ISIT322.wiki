@@ -210,7 +210,7 @@ Payment feature to tutor fees is scheduled for revision 3.
 
   5.5. The main screen will have a button to search the database for matches
 
-    5.5.1. For a student profile, the database search will return a list of matching tutors
+    5.5.1. For a student profile, the database search will return match for the user
 
 6. After the database search list returns, the app shall display the review screen
 
@@ -218,13 +218,11 @@ Payment feature to tutor fees is scheduled for revision 3.
 
   6.2. For a student profile, the review screen will display the profile of one tutor at a time
 
-  6.3. For a student profile, the review screen will have a select tutor button
-
-    6.3.1. When the select tutor button is pressed, the app will send the displayed tutor selection to the server and save the displayed tutor on the local storage
+  6.3.1. When the select tutor button is pressed, the app will send the displayed tutor selection to the server and save the displayed tutor on the local storage
 
 7. The server will search the database for matches where students and tutors have selected each other
 
-8. The server will send notifications with contact information to each student and tutor according to the settings in the individual’s profile.
+8. The server will send notifications with contact information to each student and tutor according to the settings in the individual’s profile. ( not implemented)
 
 9. The server will send a notification with contact information to each user’s app
 
