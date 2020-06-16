@@ -21,7 +21,7 @@ https://github.com/Thaisap/ISIT322/wiki
   
 ### 1. Tasks remaining to do
 
-![REMAINING](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/remaining%200607.JPG)
+None
 
 ### 2. Current tasks
 
@@ -29,11 +29,12 @@ None
 
 ### 3. Completed tasks
 
-![COMPLETED](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/Completed.JPG)
+![completed tasks](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/0615completedtask.JPG)
 
 ### 4. Activity Summary 
 
-![SUMMARY](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/Summary0607.JPG)
+![summary](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/0615%20completed.JPG)
+
 ### 5. Problems encountered or potential problems expected:
 
 None
@@ -44,7 +45,7 @@ None
 ![wbs1](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/WBS0607.JPG)
 
 
-![wbs2](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/WBS20607.JPG)
+![wbs](https://github.com/Thaisap/ISIT322/blob/master/WikiPhotos/0615wbs.JPG)
 
 
 
